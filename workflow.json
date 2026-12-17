@@ -1,0 +1,31 @@
+{
+  "id": "chrome",
+  "name": "Google Chrome",
+  "version": "1.0.0",
+  "description": "Fuzzy search & focus open Chrome tabs (c) and search newest-first browsing history across profiles (o).",
+  "icon": "globe",
+  "enabled": true,
+  "env": {},
+  "triggers": [
+    {
+      "keyword": "c",
+      "title": "Chrome Tabs",
+      "subtitle": "Fuzzy search and switch open Google Chrome tabs",
+      "script": "python3 ./chrome.py tabs",
+      "icon": "rectangle.stack",
+      "requireSpace": true,
+      "debounceMs": 40,
+      "preserveOrder": true
+    },
+    {
+      "keyword": "o",
+      "title": "Chrome History",
+      "subtitle": "Search Chrome history across all profiles (newest first)",
+      "script": "python3 ./chrome.py history",
+      "icon": "clock.arrow.circlepath",
+      "requireSpace": true,
+      "debounceMs": 40,
+      "preserveOrder": true
+    }
+  ]
+}
